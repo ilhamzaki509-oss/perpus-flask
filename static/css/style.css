@@ -1,0 +1,24 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+main {
+    min-height: 70vh;
+}
+
+footer {
+    border-top: 1px solid #ddd;
+}
+
+.table {
+    background-color: white;
+}
+
+.card {
+    border-radius: 10px;
+}
